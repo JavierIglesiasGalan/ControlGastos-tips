@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T05:15:48Z",
+  "updated_at": "2026-12-04T06:00:00Z",
   "methods": [
     {
       "key": "debt",
@@ -900,6 +900,18 @@
         "compras",
         "regalos",
         "ocio"
+      ]
+    },
+    {
+      "title": "La factura eléctrica roza los 100 euros al mes, la más alta de los últimos 4 años, advierte OCU",
+      "summary": "La OCU calcula que un hogar medio con PVPC pagó 98,99 euros en noviembre, un 6,5% más, por el alza de los mercados de futuros. Recomienda valorar una tarifa fija a 12 meses y vigilar las revisiones de contratos del mercado libre a comienzos de año.",
+      "url": "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2026/subidaluz301126",
+      "source": "OCU",
+      "published": "2026-11-30",
+      "keywords": [
+        "luz",
+        "suministros",
+        "vivienda"
       ]
     }
   ]
