@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T06:00:00Z",
+  "updated_at": "2026-12-06T05:15:45Z",
   "methods": [
     {
       "key": "debt",
@@ -912,6 +912,18 @@
         "luz",
         "suministros",
         "vivienda"
+      ]
+    },
+    {
+      "published": "2026-12-03",
+      "source": "OCU",
+      "title": "Observatorio OCU de precios: los alimentos navideños suben un 8,6% en apenas un año",
+      "url": "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2026/1olaobservatorionavidad031226",
+      "summary": "El primer control de OCU sitúa en un 8,6% la subida media de los alimentos frescos navideños, la mayor desde 2018, con 15 de 17 productos al alza. Recomienda comprar con antelación, vigilar ofertas y valorar alternativas más baratas.",
+      "keywords": [
+        "supermercado",
+        "alimentacion",
+        "regalos"
       ]
     }
   ]
