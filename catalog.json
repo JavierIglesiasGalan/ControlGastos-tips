@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T05:15:45Z",
+  "updated_at": "2026-12-13T05:15:38Z",
   "methods": [
     {
       "key": "debt",
@@ -924,6 +924,18 @@
         "supermercado",
         "alimentacion",
         "regalos"
+      ]
+    },
+    {
+      "title": "¿Tarifa fija de luz? Evita sorpresas en enero",
+      "summary": "OCU avisa de que muchos contratos de tarifa fija pueden encarecerse en enero por la actualización automática al IPC y por cláusulas que trasladan ciertos costes del sistema eléctrico. Recomienda revisar las condiciones del contrato y comparar ofertas con precio garantizado.",
+      "url": "https://www.ocu.org/vivienda-y-energia/gas-luz/noticias/ahorro-estabilidad-cce",
+      "source": "OCU",
+      "published": "2026-12-09",
+      "keywords": [
+        "luz",
+        "suministros",
+        "vivienda"
       ]
     }
   ]
