@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T05:15:38Z",
+  "updated_at": "2026-12-14T05:15:27Z",
   "methods": [
     {
       "key": "debt",
@@ -915,6 +915,18 @@
       ]
     },
     {
+      "title": "La factura eléctrica roza los 100 euros al mes, la más alta de los últimos 4 años, advierte OCU",
+      "summary": "La factura media de la tarifa regulada (PVPC) subió un 6,5 % en noviembre hasta unos 99 euros al mes. OCU aconseja valorar una tarifa fija de 12 meses para protegerse de nuevas subidas.",
+      "url": "https://www.ocu.org/vivienda-y-energia/gas-luz/notas-de-prensa/luza100",
+      "source": "OCU",
+      "published": "2026-12-02",
+      "keywords": [
+        "luz",
+        "suministros",
+        "vivienda"
+      ]
+    },
+    {
       "published": "2026-12-03",
       "source": "OCU",
       "title": "Observatorio OCU de precios: los alimentos navideños suben un 8,6% en apenas un año",
@@ -936,6 +948,18 @@
         "luz",
         "suministros",
         "vivienda"
+      ]
+    },
+    {
+      "title": "El gasto navideño previsto vuelve a subir: 818 euros por persona, según una encuesta de OCU",
+      "summary": "Una encuesta de OCU estima un gasto medio navideño de 818 euros por persona, un 3 % más que el año pasado, con los regalos como mayor partida. Más de la mitad prevé gastar más de lo planeado.",
+      "url": "https://www.ocu.org/consumo-familia/derechos-consumidor/notas-de-prensa/encuestanavidad2026",
+      "source": "OCU",
+      "published": "2026-12-10",
+      "keywords": [
+        "regalos",
+        "compras",
+        "ocio"
       ]
     }
   ]
