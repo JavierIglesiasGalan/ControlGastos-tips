@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T05:15:27Z",
+  "updated_at": "2026-12-16T05:15:14Z",
   "methods": [
     {
       "key": "debt",
@@ -960,6 +960,18 @@
         "regalos",
         "compras",
         "ocio"
+      ]
+    },
+    {
+      "title": "OCU advierte de una subida encubierta de la luz de unos 50 euros en la mayoría de las tarifas fijas a partir de enero",
+      "summary": "Según OCU, en torno al 75% de los hogares con tarifa fija verán subir su factura en enero por una cláusula de actualización según el IPC. Conviene revisar el contrato y comparar ofertas con precio estable.",
+      "url": "https://www.ocu.org/vivienda-y-energia/gas-luz/notas-de-prensa/compracolectivaenergia3",
+      "source": "OCU",
+      "published": "2026-12-09",
+      "keywords": [
+        "luz",
+        "suministros",
+        "vivienda"
       ]
     }
   ]
